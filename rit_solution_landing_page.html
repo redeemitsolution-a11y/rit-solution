@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIT-SOLUTION | Door to Digital World • Redeem IT Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#eef8ff',
+                            100: '#d8f0ff',
+                            200: '#b9e5ff',
+                            300: '#89d4ff',
+                            400: '#38bdf8',
+                            500: '#0082ea',
+                            600: '#005696', // Brand Deep Blue
+                            700: '#004377',
+                            800: '#023057',
+                            900: '#03203d',
+                            950: '#021224',
+                        },
+                        cyanAccent: '#00f2fe',
+                        emeraldAccent: '#10b981',
+                        violetAccent: '#8b5cf6'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 3s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        glow: {
+                            '0%': { filter: 'drop-shadow(0 0 10px rgba(0, 242, 254, 0.3))' },
+                            '100%': { filter: 'drop-shadow(0 0 25px rgba(0, 242, 254, 0.8))' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #021224;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #005696;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0082ea;
+        }
+        .glass-panel {
+            background: rgba(3, 32, 61, 0.70);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-card {
+            background: rgba(2, 18, 36, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(0, 242, 254, 0.5);
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px -15px rgba(0, 86, 150, 0.5);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #ffffff 0%, #38bdf8 50%, #00f2fe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .tech-grid-bg {
+            background-image: radial-gradient(rgba(0, 130, 234, 0.12) 1px, transparent 0);
+            background-size: 32px 32px;
+        }
+    </style>
+</head>
+<body class="bg-[#010a14] text-slate-100 font-sans overflow-x-hidden selection:bg-brand-500 selection:text-white tech-grid-bg">
+
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <div class="glass-panel rounded-2xl px-5 py-3 flex items-center justify-between shadow-2xl border border-brand-500/20">
+                
+                <!-- Logo Matching User Uploaded RITS Logo -->
+                <a href="#hero" class="flex items-center gap-3.5 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-600 to-brand-900 flex items-center justify-center p-1.5 shadow-lg shadow-brand-600/40 group-hover:scale-105 transition-transform duration-300 border border-brand-400/30">
+                        <svg viewBox="0 0 200 200" class="w-full h-full text-white fill-current">
+                            <!-- Code Tag < /> -->
+                            <rect x="88" y="10" width="24" height="18" rx="3" fill="#00f2fe"/>
+                            <text x="100" y="23" font-family="monospace" font-weight="900" font-size="13" text-anchor="middle" fill="#010a14">&lt;/&gt;</text>
+                            
+                            <!-- Laptop Outline -->
+                            <rect x="30" y="32" width="140" height="92" rx="14" fill="none" stroke="currentColor" stroke-width="11"/>
+                            <path d="M10 142 H190 L170 158 H30 Z" fill="currentColor"/>
+                            
+                            <!-- RTS Text Styling inside Screen -->
+                            <text x="54" y="102" font-family="Arial, sans-serif" font-weight="900" font-size="56" fill="currentColor">R</text>
+                            <path d="M80 50 H120 V115 H100 V68 H80 Z" fill="currentColor"/> <!-- T shape -->
+                            <text x="120" y="102" font-family="Arial, sans-serif" font-weight="900" font-size="56" fill="currentColor">S</text>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-extrabold text-lg sm:text-xl tracking-wider text-white leading-none">RIT<span class="text-cyanAccent">-SOLUTION</span></span>
+                        <span class="text-[9px] sm:text-[10px] tracking-widest text-brand-300 uppercase font-mono mt-1 font-semibold">Door to Digital World</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+                    <a href="#hero" class="hover:text-cyanAccent transition-colors">Accueil</a>
+                    <a href="#services" class="hover:text-cyanAccent transition-colors">Nos Services</a>
+                    <a href="#academy" class="hover:text-cyanAccent transition-colors">RIT Academy</a>
+                    <a href="#simulator" class="hover:text-cyanAccent transition-colors">Démo IoT & Code</a>
+                    <a href="#estimator" class="hover:text-cyanAccent transition-colors">Devis Express</a>
+                    <a href="#ceo" class="hover:text-cyanAccent transition-colors">Direction</a>
+                    <a href="#contact" class="hover:text-cyanAccent transition-colors">Contact</a>
+                </nav>
+
+                <!-- Action Button -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="#estimator" class="relative inline-flex items-center justify-center p-0.5 overflow-hidden text-xs font-bold text-white rounded-xl group bg-gradient-to-br from-brand-500 to-cyanAccent hover:shadow-lg hover:shadow-cyanAccent/30 transition-all">
+                        <span class="relative px-4 py-2.5 transition-all ease-in duration-75 bg-brand-950 rounded-[10px] group-hover:bg-opacity-0 flex items-center gap-2">
+                            <i class="fa-solid fa-calculator text-cyanAccent group-hover:text-white"></i>
+                            <span>Calculer mon Devis</span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Mobile Navigation Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-300 hover:text-white p-2 focus:outline-none" aria-label="Menu Mobile">
+                    <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden px-4 pt-2 pb-6 max-w-7xl mx-auto">
+            <div class="glass-panel rounded-2xl p-6 flex flex-col gap-4 text-center text-slate-200 font-medium border border-brand-500/30">
+                <a href="#hero" class="mobile-link py-2 border-b border-slate-800 hover:text-cyanAccent">Accueil</a>
+                <a href="#services" class="mobile-link py-2 border-b border-slate-800 hover:text-cyanAccent">Nos Services</a>
+                <a href="#academy" class="mobile-link py-2 border-b border-slate-800 hover:text-cyanAccent">Formations IT</a>
+                <a href="#simulator" class="mobile-link py-2 border-b border-slate-800 hover:text-cyanAccent">Démo IoT & Code</a>
+                <a href="#estimator" class="mobile-link py-2 border-b border-slate-800 hover:text-cyanAccent">Calculateur de Devis</a>
+                <a href="#ceo" class="mobile-link py-2 border-b border-slate-800 hover:text-cyanAccent">CEO & Leadership</a>
+                <a href="#contact" class="mobile-link py-2 hover:text-cyanAccent">Nous Contacter</a>
+                <a href="#estimator" class="mobile-link mt-2 w-full py-3 bg-gradient-to-r from-brand-600 to-cyanAccent text-slate-950 font-extrabold rounded-xl shadow-lg">
+                    Demander un Devis Express
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-32 pb-20 overflow-hidden">
+        <!-- Interactive Canvas Background -->
+        <canvas id="tech-canvas" class="absolute inset-0 w-full h-full opacity-45 pointer-events-none"></canvas>
+        
+        <!-- Glowing Lights Backdrop -->
+        <div class="absolute top-1/3 left-10 w-96 h-96 bg-brand-600/25 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-10 right-10 w-96 h-96 bg-cyanAccent/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-8">
+                    <!-- Badge -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-panel text-xs sm:text-sm font-semibold text-cyanAccent border border-brand-400/40 shadow-inner">
+                        <span class="flex h-2.5 w-2.5 rounded-full bg-cyanAccent animate-ping"></span>
+                        <i class="fa-solid fa-door-open"></i>
+                        <span>REDEEM IT SOLUTIONS • Door to Digital World</span>
+                    </div>
+
+                    <!-- Main Headline -->
+                    <h1 class="text-4xl sm:text-6xl xl:text-7xl font-black tracking-tight leading-[1.1]">
+                        Votre Partenaire Global en <span class="gradient-text">Ingénierie & Transformation</span> Numérique.
+                    </h1>
+
+                    <!-- Subtitle -->
+                    <p class="text-slate-300 text-base sm:text-xl max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+                        De la conception d'applications Web, Android et iOS jusqu'à l'implémentation d'infrastructures réseaux, IoT, Wi-Fi publics, vidéosurveillance et formations certifiantes.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#services" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-brand-600 via-brand-500 to-cyanAccent hover:from-brand-500 hover:to-cyanAccent text-slate-950 font-extrabold rounded-xl shadow-xl shadow-brand-600/30 transition-all duration-300 hover:scale-105 flex items-center justify-center gap-3">
+                            <span>Explorer Nos Métiers</span>
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                        <a href="#" onclick="openWhatsapp('Bonjour RIT-SOLUTION, je souhaite échanger avec un ingénieur.')" class="w-full sm:w-auto px-8 py-4 glass-panel hover:bg-slate-800 text-white font-bold rounded-xl transition-all duration-300 flex items-center justify-center gap-3 border border-slate-700 hover:border-emeraldAccent/50">
+                            <i class="fa-brands fa-whatsapp text-emeraldAccent text-xl"></i>
+                            <span>Discussion WhatsApp</span>
+                        </a>
+                    </div>
+
+                    <!-- Counter Metrics -->
+                    <div class="pt-8 grid grid-cols-3 gap-4 border-t border-slate-800/80 max-w-xl mx-auto lg:mx-0">
+                        <div class="p-3.5 glass-card rounded-2xl text-center">
+                            <div class="text-2xl sm:text-3xl font-extrabold text-cyanAccent font-mono">100%</div>
+                            <div class="text-xs text-slate-400 font-medium mt-1">Sur-Mesure</div>
+                        </div>
+                        <div class="p-3.5 glass-card rounded-2xl text-center">
+                            <div class="text-2xl sm:text-3xl font-extrabold text-brand-400 font-mono">24/7</div>
+                            <div class="text-xs text-slate-400 font-medium mt-1">Monitoring & Support</div>
+                        </div>
+                        <div class="p-3.5 glass-card rounded-2xl text-center">
+                            <div class="text-2xl sm:text-3xl font-extrabold text-emeraldAccent font-mono">360°</div>
+                            <div class="text-xs text-slate-400 font-medium mt-1">Génie Informatique</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Animated Cyber Mockup Card -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none animate-float">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-brand-600 via-cyanAccent to-violetAccent rounded-3xl blur-xl opacity-60 animate-pulse-slow"></div>
+                        
+                        <div class="relative glass-panel rounded-3xl p-6 sm:p-7 space-y-5 border border-slate-700/80 shadow-2xl">
+                            
+                            <!-- Header of Mockup -->
+                            <div class="flex items-center justify-between border-b border-slate-800/80 pb-4">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+                                    <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
+                                    <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
+                                </div>
+                                <span class="text-xs font-mono text-slate-400 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-server text-cyanAccent text-[10px]"></i>
+                                    rits-system-v2.4 :: active
+                                </span>
+                            </div>
+
+                            <!-- Interactive Active Modules -->
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+                                    <div class="flex items-center gap-3">
+                                        <div class="p-2.5 rounded-lg bg-brand-600/30 text-cyanAccent">
+                                            <i class="fa-solid fa-mobile-screen-button text-lg"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xs font-bold text-white">Apps Web, Android & iOS</h4>
+                                            <p class="text-[11px] text-slate-400">React Native, Flutter, REST APIs</p>
+                                        </div>
+                                    </div>
+                                    <span class="px-2.5 py-1 text-[10px] font-mono rounded-full bg-brand-500/20 text-cyanAccent border border-brand-500/30">ACTIF</span>
+                                </div>
+
+                                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+                                    <div class="flex items-center gap-3">
+                                        <div class="p-2.5 rounded-lg bg-emeraldAccent/20 text-emeraldAccent">
+                                            <i class="fa-solid fa-network-wired text-lg"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xs font-bold text-white">Réseaux Enterprise & IoT</h4>
+                                            <p class="text-[11px] text-slate-400">Capteurs, MikroTik, Switchs</p>
+                                        </div>
+                                    </div>
+                                    <span class="px-2.5 py-1 text-[10px] font-mono rounded-full bg-emeraldAccent/20 text-emeraldAccent border border-emeraldAccent/30">OPTIMISÉ</span>
+                                </div>
+
+                                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+                                    <div class="flex items-center gap-3">
+                                        <div class="p-2.5 rounded-lg bg-violetAccent/20 text-violetAccent">
+                                            <i class="fa-solid fa-video text-lg"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xs font-bold text-white">Wi-Fi Public & Caméras IP</h4>
+                                            <p class="text-[11px] text-slate-400">Portail Captif, AI Surveillance</p>
+                                        </div>
+                                    </div>
+                                    <span class="px-2.5 py-1 text-[10px] font-mono rounded-full bg-violetAccent/20 text-violetAccent border border-violetAccent/30">SÉCURISÉ</span>
+                                </div>
+                            </div>
+
+                            <!-- Live Code Terminal Output -->
+                            <div class="p-4 rounded-xl bg-black/70 font-mono text-xs text-slate-300 space-y-1.5 border border-slate-800">
+                                <div class="text-slate-500">// System Initializing RIT-SOLUTION</div>
+                                <div><span class="text-cyanAccent">const</span> clientProject = <span class="text-yellow-400">new</span> DigitalTransform();</div>
+                                <div>clientProject.<span class="text-emeraldAccent">deployArchitect</span>({ lead: <span class="text-amber-300">"Ir. Moïse AGANZE"</span> });</div>
+                                <div class="text-emeraldAccent flex items-center gap-2 pt-1">
+                                    <span class="w-2 h-2 rounded-full bg-emeraldAccent animate-ping"></span>
+                                    <span>Status 200: Door to Digital World Opened.</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 relative bg-slate-950/70 border-t border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-cyanAccent font-mono text-xs tracking-widest uppercase font-bold px-3.5 py-1.5 rounded-full bg-brand-900/60 border border-brand-500/30">
+                    Savoir-Faire & Expertise Technique
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight">
+                    Nos Solutions Informatiques <span class="gradient-text">360° Sur-Mesure</span>
+                </h2>
+                <p class="text-slate-400 text-base sm:text-lg font-light">
+                    RIT-SOLUTION réunit toutes les compétences de l'ingénierie logicielle, des réseaux informatiques et de l'IoT pour propulser votre structure.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1: Web & Mobile -->
+                <div class="glass-card rounded-2xl p-8 relative overflow-hidden group">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-brand-500/30 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 group-hover:text-cyanAccent transition-colors">
+                        Conception Web, Android & iOS
+                    </h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-6 font-light">
+                        Développement sur-mesure de logiciels métier, sites web ultra-rapides, plateformes Cloud et applications mobiles hybrides et natives Android & iOS.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-400 mb-6">
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyanAccent"></i> Applications Mobile Android & iOS</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyanAccent"></i> Plateformes Web ERP/CRM & SaaS</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyanAccent"></i> Architecture API REST & Cloud Security</li>
+                    </ul>
+                    <button onclick="openServiceModal('dev')" class="inline-flex items-center gap-2 text-xs font-bold text-cyanAccent hover:underline">
+                        <span>Détails & Technologies</span> <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 2: IT Systems & IoT -->
+                <div class="glass-card rounded-2xl p-8 relative overflow-hidden group">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-emerald-500/30 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 group-hover:text-emeraldAccent transition-colors">
+                        Systèmes Informatiques, Réseaux & IoT
+                    </h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-6 font-light">
+                        Ingénierie réseau entreprise (LAN/WAN/VPN), baies de brassage, routage sécurisé et automatisation IoT par capteurs intelligents connectés.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-400 mb-6">
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-emeraldAccent"></i> Configuration Switchs, Routeurs & Firewalls</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-emeraldAccent"></i> Capteurs IoT & Télémesure Industrielle</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-emeraldAccent"></i> Audit de sécurité & Sauvegardes</li>
+                    </ul>
+                    <button onclick="openServiceModal('iot')" class="inline-flex items-center gap-2 text-xs font-bold text-emeraldAccent hover:underline">
+                        <span>Détails & Technologies</span> <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 3: Wi-Fi & Surveillance -->
+                <div class="glass-card rounded-2xl p-8 relative overflow-hidden group">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-700 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-violet-500/30 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 group-hover:text-violetAccent transition-colors">
+                        Wi-Fi Publics & Vidéosurveillance IP
+                    </h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-6 font-light">
+                        Installation de hotspots Wi-Fi gérés avec portail captif d'authentification pour hôtels, universités et caméras vidéo IP HD avec contrôle à distance.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-400 mb-6">
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-violetAccent"></i> Portails Captifs Wi-Fi Personnalisés</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-violetAccent"></i> Caméras IP Vision Nocturne & IA</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-violetAccent"></i> Visualisation Mobile sur Smartphone</li>
+                    </ul>
+                    <button onclick="openServiceModal('cctv')" class="inline-flex items-center gap-2 text-xs font-bold text-violetAccent hover:underline">
+                        <span>Détails & Technologies</span> <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 4: Training & Certification -->
+                <div class="glass-card rounded-2xl p-8 relative overflow-hidden group">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-700 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-amber-500/30 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 group-hover:text-amber-400 transition-colors">
+                        Formations IT Pratiques (RIT Academy)
+                    </h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-6 font-light">
+                        Programmes d'apprentissage axés à 80% sur le terrain pour former vos cadres ou étudiants aux métiers du dev, réseau, IoT et vidéosurveillance.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-400 mb-6">
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-amber-400"></i> Formations Pratiques Individuelles & Groupes</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-amber-400"></i> Certificats de Fin de Session</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-amber-400"></i> Reconversion Pro & Perfectionnement</li>
+                    </ul>
+                    <a href="#academy" class="inline-flex items-center gap-2 text-xs font-bold text-amber-400 hover:underline">
+                        <span>Voir le catalogue académique</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 5: Digital Projects & Consulting -->
+                <div class="glass-card rounded-2xl p-8 relative overflow-hidden group">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-pink-500 to-rose-700 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-pink-500/30 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-diagram-project"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 group-hover:text-pink-400 transition-colors">
+                        Mise en Place de Projets & Accompagnement
+                    </h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-6 font-light">
+                        Assistance à maîtrise d'ouvrage, rédaction des cahiers des charges techniques, gestion de projets numériques Agiles et stratégie de numérisation.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-400 mb-6">
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-pink-400"></i> Études de faisabilité & Cahiers des charges</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-pink-400"></i> Conduite du changement digital</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-pink-400"></i> Suivi technique et garantie qualité</li>
+                    </ul>
+                    <button onclick="openServiceModal('consulting')" class="inline-flex items-center gap-2 text-xs font-bold text-pink-400 hover:underline">
+                        <span>Détails & Technologies</span> <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 6: Maintenance & Cyber Security -->
+                <div class="glass-card rounded-2xl p-8 relative overflow-hidden group">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-700 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-cyan-500/30 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 group-hover:text-cyanAccent transition-colors">
+                        Infogérance & Maintenance Informatique
+                    </h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-6 font-light">
+                        Maintenance préventive et curative des ordinateurs, serveurs et équipements réseaux. Assistance technique rapide et plan de continuité d'activité.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-400 mb-6">
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyanAccent"></i> Contrats de maintenance annuelle</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyanAccent"></i> Télémaintenance & Intervention sur site</li>
+                        <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-cyanAccent"></i> Nettoyage, Sécurité & Mises à jour</li>
+                    </ul>
+                    <button onclick="openServiceModal('maintenance')" class="inline-flex items-center gap-2 text-xs font-bold text-cyanAccent hover:underline">
+                        <span>Détails & Technologies</span> <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="simulator" class="py-24 relative bg-slate-900/80 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
+                <span class="text-emeraldAccent font-mono text-xs tracking-widest uppercase font-bold px-3 py-1 rounded-full bg-emerald-950/60 border border-emerald-500/30">
+                    Démonstrateur Interactif
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight">
+                    Simulateur de Nos <span class="gradient-text">Technologies & Métiers</span>
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    Testez virtuellement les différents pôles techniques d'intervention de RIT-SOLUTION.
+                </p>
+            </div>
+
+            <!-- Terminal / Panel Interactive Switcher -->
+            <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-brand-500/30 max-w-5xl mx-auto shadow-2xl">
+                
+                <!-- Tab Buttons -->
+                <div class="flex flex-wrap items-center gap-3 border-b border-slate-800 pb-6 mb-6">
+                    <button onclick="switchSim('iot')" id="sim-btn-iot" class="sim-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-600 text-white flex items-center gap-2 transition-all">
+                        <i class="fa-solid fa-microchip"></i> Capteur IoT Live
+                    </button>
+                    <button onclick="switchSim('wifi')" id="sim-btn-wifi" class="sim-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-950 text-slate-400 hover:text-white flex items-center gap-2 transition-all border border-slate-800">
+                        <i class="fa-solid fa-wifi"></i> Hotspot Wi-Fi Public
+                    </button>
+                    <button onclick="switchSim('cam')" id="sim-btn-cam" class="sim-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-950 text-slate-400 hover:text-white flex items-center gap-2 transition-all border border-slate-800">
+                        <i class="fa-solid fa-video"></i> Flux Vidéosurveillance IP
+                    </button>
+                    <button onclick="switchSim('code')" id="sim-btn-code" class="sim-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-950 text-slate-400 hover:text-white flex items-center gap-2 transition-all border border-slate-800">
+                        <i class="fa-solid fa-code"></i> Compilateur App Mobile
+                    </button>
+                </div>
+
+                <!-- Sim Content Screens -->
+                <div id="sim-screen-iot" class="sim-content space-y-6">
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-center">
+                            <span class="text-xs text-slate-400 block font-mono">Température Entrepôt</span>
+                            <span class="text-3xl font-extrabold text-cyanAccent font-mono mt-1 block" id="sim-temp">24.5°C</span>
+                            <span class="text-[10px] text-emeraldAccent mt-1 block"> Normal (ESP32 Node)</span>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-center">
+                            <span class="text-xs text-slate-400 block font-mono">Humidité Ambiante</span>
+                            <span class="text-3xl font-extrabold text-brand-400 font-mono mt-1 block" id="sim-hum">52%</span>
+                            <span class="text-[10px] text-emeraldAccent mt-1 block"> Seuil Conforme</span>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-center">
+                            <span class="text-xs text-slate-400 block font-mono">Détection Présence</span>
+                            <span class="text-3xl font-extrabold text-emeraldAccent font-mono mt-1 block" id="sim-motion">INACTIF</span>
+                            <span class="text-[10px] text-slate-400 mt-1 block">Capteur PIR V3</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between p-4 bg-black/60 rounded-xl border border-slate-800">
+                        <span class="text-xs font-mono text-slate-300">Simuler une variation de mesure IoT:</span>
+                        <button onclick="triggerIotUpdate()" class="px-4 py-2 bg-brand-600 hover:bg-brand-500 text-white font-bold rounded-lg text-xs transition-colors">
+                            <i class="fa-solid fa-arrows-rotate mr-1"></i> Générer Télémesure
+                        </button>
+                    </div>
+                </div>
+
+                <div id="sim-screen-wifi" class="sim-content hidden space-y-4">
+                    <div class="p-6 rounded-2xl bg-slate-950 border border-brand-500/30 text-center space-y-4">
+                        <div class="w-16 h-16 rounded-full bg-brand-600/20 text-cyanAccent flex items-center justify-center mx-auto text-3xl border border-brand-500/40">
+                            <i class="fa-solid fa-wifi"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-white">Portail Captif RIT-SOLUTION Hotspot</h4>
+                        <p class="text-xs text-slate-300 max-w-md mx-auto">Bienvenue sur le réseau Wi-Fi Haut Débit sécurisé. Veuillez vous authentifier pour continuer.</p>
+                        <div class="max-w-xs mx-auto space-y-2">
+                            <input type="text" placeholder="Code Coupon / Numéro Téléphone" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white text-center focus:outline-none focus:border-cyanAccent">
+                            <button onclick="simConnectWifi()" class="w-full py-2.5 bg-gradient-to-r from-brand-600 to-cyanAccent text-slate-950 font-bold rounded-lg text-xs shadow-lg">
+                                Connexion au Wi-Fi
+                            </button>
+                        </div>
+                        <div id="wifi-status-msg" class="text-xs font-mono text-slate-400"></div>
+                    </div>
+                </div>
+
+                <div id="sim-screen-cam" class="sim-content hidden space-y-4">
+                    <div class="relative rounded-2xl overflow-hidden bg-black aspect-video border border-slate-800 flex items-center justify-center">
+                        <div class="absolute top-4 left-4 flex items-center gap-2 bg-black/70 px-3 py-1 rounded-full border border-slate-800 text-[11px] font-mono text-emeraldAccent">
+                            <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+                            <span>CAM-01 • EN DIRECT (1080P HD)</span>
+                        </div>
+                        <div class="text-center space-y-3 p-6">
+                            <i class="fa-solid fa-video-slash text-5xl text-slate-600"></i>
+                            <p class="text-xs text-slate-400 font-mono">Flux de Caméra IP Sécurisé via NVR RIT-SOLUTION</p>
+                            <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emeraldAccent rounded-md text-[10px] font-mono border border-emerald-500/30">
+                                Cryptage AES-256 Activé
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="sim-screen-code" class="sim-content hidden space-y-4">
+                    <div class="p-4 rounded-xl bg-black font-mono text-xs text-slate-300 space-y-2 border border-slate-800">
+                        <div class="text-slate-500">// Code source Application Mobile Cross-Platform</div>
+                        <div><span class="text-purple-400">import</span> { RITAppEngine } <span class="text-purple-400">from</span> <span class="text-emerald-300">'@rit-solution/core'</span>;</div>
+                        <br>
+                        <div><span class="text-blue-400">class</span> <span class="text-yellow-300">EnterpriseApp</span> extends <span class="text-yellow-300">RITAppEngine</span> {</div>
+                        <div class="pl-4"><span class="text-blue-400">init</span>() {</div>
+                        <div class="pl-8">this.<span class="text-cyanAccent">connectDatabase</span>();</div>
+                        <div class="pl-8">this.<span class="text-cyanAccent">enablePushNotifications</span>();</div>
+                        <div class="pl-4">}</div>
+                        <div>}</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="academy" class="py-24 relative overflow-hidden border-t border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div>
+                    <span class="text-amber-400 font-mono text-xs tracking-widest uppercase font-bold px-3 py-1.5 rounded-full bg-amber-950/60 border border-amber-500/30">
+                        RIT Academy • Pôle Formation
+                    </span>
+                    <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight mt-3">
+                        Formations & <span class="text-amber-400">Montée en Compétences</span>
+                    </h2>
+                </div>
+                <p class="text-slate-400 max-w-md text-sm font-light">
+                    Maîtrisez les technologies du numérique grâce à des modules 80% pratiques dispensés par nos ingénieurs confirmés.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Training 1 -->
+                <div class="glass-panel rounded-2xl p-7 border border-slate-800 hover:border-amber-500/40 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-3 py-1 bg-amber-500/20 text-amber-300 text-xs rounded-full font-bold">Session Ouverte</span>
+                            <span class="text-xs font-mono text-slate-400"><i class="fa-regular fa-clock"></i> 8 Semaines</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Développement Web & Applications Mobiles</h3>
+                        <p class="text-slate-300 text-xs leading-relaxed mb-6 font-light">
+                            Apprenez HTML5/CSS3, JavaScript modern (React), développement d'applications mobiles Android/iOS avec Flutter et bases de données REST API.
+                        </p>
+                    </div>
+                    <button onclick="registerCourse('Développement Web & Applications Mobiles')" class="w-full py-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold rounded-xl text-xs transition-colors flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-pen-to-square"></i> S'inscrire à cette session
+                    </button>
+                </div>
+
+                <!-- Training 2 -->
+                <div class="glass-panel rounded-2xl p-7 border border-slate-800 hover:border-brand-500/40 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-3 py-1 bg-brand-500/20 text-cyanAccent text-xs rounded-full font-bold">Pratique Terrain</span>
+                            <span class="text-xs font-mono text-slate-400"><i class="fa-regular fa-clock"></i> 4 Semaines</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Réseaux, Wi-Fi Public & Caméras IP</h3>
+                        <p class="text-slate-300 text-xs leading-relaxed mb-6 font-light">
+                            Câblage structuré, configuration MikroTik/Cisco, création de portails captifs Wi-Fi, routage et montage pratique de caméras IP HD.
+                        </p>
+                    </div>
+                    <button onclick="registerCourse('Réseaux & Vidéosurveillance')" class="w-full py-3 bg-brand-600 hover:bg-brand-500 text-white font-extrabold rounded-xl text-xs transition-colors flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-pen-to-square"></i> S'inscrire à cette session
+                    </button>
+                </div>
+
+                <!-- Training 3 -->
+                <div class="glass-panel rounded-2xl p-7 border border-slate-800 hover:border-emerald-500/40 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-3 py-1 bg-emerald-500/20 text-emeraldAccent text-xs rounded-full font-bold">Spécialité IoT</span>
+                            <span class="text-xs font-mono text-slate-400"><i class="fa-regular fa-clock"></i> 4 Semaines</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Systèmes Intelligents IoT & Domotique</h3>
+                        <p class="text-slate-300 text-xs leading-relaxed mb-6 font-light">
+                            Initiation aux microcontrôleurs (ESP32/Arduino), automatisation par capteurs, réseaux sans-fil intelligents et sécurité des données IoT.
+                        </p>
+                    </div>
+                    <button onclick="registerCourse('IoT & Domotique')" class="w-full py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold rounded-xl text-xs transition-colors flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-pen-to-square"></i> S'inscrire à cette session
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="estimator" class="py-24 relative bg-slate-900/90 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-cyanAccent font-mono text-xs tracking-widest uppercase font-bold px-3 py-1.5 rounded-full bg-brand-900/60 border border-brand-500/30">
+                        Estimateur Interactif
+                    </span>
+                    <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight">
+                        Configurez Votre Projet en <span class="gradient-text">Quelques Clics</span>
+                    </h2>
+                    <p class="text-slate-300 text-base font-light leading-relaxed">
+                        Sélectionnez les services requis pour votre entreprise et obtenez une estimation immédiate à transmettre directement à nos ingénieurs.
+                    </p>
+                    <div class="p-4 rounded-2xl glass-panel border border-brand-500/30 flex items-start gap-4">
+                        <i class="fa-solid fa-circle-info text-2xl text-amber-400 mt-1"></i>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            <strong>Note :</strong> L'estimation générée est indicative. Un audit sur site ou un échange avec le CEO affinera le budget exact.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-slate-700 shadow-2xl relative">
+                        <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
+                            <i class="fa-solid fa-sliders text-cyanAccent"></i> Calculateur de Devis Express
+                        </h3>
+
+                        <form id="calculator-form" onsubmit="handleQuoteSubmit(event)" class="space-y-5">
+                            
+                            <!-- App Dev -->
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">1. Applications & Développement</label>
+                                <select id="opt-app" onchange="calculateEstimate()" class="w-full bg-slate-950 text-slate-200 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-cyanAccent">
+                                    <option value="0">Aucun projet applicatif</option>
+                                    <option value="350">Site Web Vitrine Professionnel ($350+)</option>
+                                    <option value="800">Plateforme Web Complexe / ERP / SaaS ($800+)</option>
+                                    <option value="600">Application Mobile Android ($600+)</option>
+                                    <option value="1200">Application Mobile Hybride (Android + iOS) ($1200+)</option>
+                                </select>
+                            </div>
+
+                            <!-- Network & IoT -->
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">2. Réseaux Informatiques & IoT</label>
+                                <select id="opt-network" onchange="calculateEstimate()" class="w-full bg-slate-950 text-slate-200 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-cyanAccent">
+                                    <option value="0">Aucun besoin réseau</option>
+                                    <option value="250">Installation Wi-Fi Entreprise / Hotspot ($250+)</option>
+                                    <option value="450">Câblage Structuré & Baie de Brassage ($450+)</option>
+                                    <option value="700">Système Intégré IoT & Capteurs ($700+)</option>
+                                </select>
+                            </div>
+
+                            <!-- CCTV -->
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">3. Vidéosurveillance & Sécurité</label>
+                                <select id="opt-cctv" onchange="calculateEstimate()" class="w-full bg-slate-950 text-slate-200 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-cyanAccent">
+                                    <option value="0">Pas de caméras requis</option>
+                                    <option value="300">Kit 4 Caméras IP HD + Enregistreur ($300+)</option>
+                                    <option value="550">Kit 8 Caméras IP HD + Stockage Cloud ($550+)</option>
+                                    <option value="950">Kit 16 Caméras IP + Surveillance IA ($950+)</option>
+                                </select>
+                            </div>
+
+                            <!-- Training & Consulting -->
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">4. Formation & Accompagnement Projets</label>
+                                <select id="opt-training" onchange="calculateEstimate()" class="w-full bg-slate-950 text-slate-200 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-cyanAccent">
+                                    <option value="0">Pas de formation souhaitée</option>
+                                    <option value="150">Formation du Personnel Interne ($150+)</option>
+                                    <option value="200">Accompagnement & Gestion de Projet Numérique ($200+)</option>
+                                </select>
+                            </div>
+
+                            <!-- Total Display -->
+                            <div class="p-4 rounded-xl bg-slate-950/90 border border-brand-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                <div>
+                                    <span class="text-[11px] text-slate-400 block font-mono">ESTIMATION DU PROJET</span>
+                                    <span id="estimated-price" class="text-3xl font-extrabold text-cyanAccent font-mono">$0 USD</span>
+                                </div>
+                                <button type="submit" class="px-6 py-3.5 bg-gradient-to-r from-brand-600 via-brand-500 to-cyanAccent text-slate-950 font-extrabold rounded-xl text-xs shadow-lg transition-all hover:scale-105">
+                                    Transmettre cette Configuration <i class="fa-solid fa-paper-plane ml-1"></i>
+                                </button>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="ceo" class="py-24 relative border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass-panel rounded-3xl p-8 sm:p-12 border border-slate-800 relative overflow-hidden">
+                <div class="grid lg:grid-cols-12 gap-10 items-center">
+                    
+                    <!-- CEO Avatar Box -->
+                    <div class="lg:col-span-5 text-center">
+                        <div class="relative inline-block mx-auto mb-6">
+                            <div class="absolute -inset-2 bg-gradient-to-r from-brand-500 to-cyanAccent rounded-full blur-md opacity-75 animate-pulse"></div>
+                            
+                            <div class="relative w-44 h-44 rounded-full bg-slate-900 border-4 border-brand-500/50 flex items-center justify-center mx-auto overflow-hidden shadow-2xl">
+                                <i class="fa-solid fa-user-gear text-6xl text-slate-300"></i>
+                            </div>
+                            <span class="absolute bottom-2 right-2 bg-emeraldAccent text-slate-950 font-extrabold text-[10px] px-3 py-1 rounded-full shadow-lg border border-white">
+                                INGENIEUR CEO
+                            </span>
+                        </div>
+
+                        <h3 class="text-2xl font-extrabold text-white">Ir. Moïse AGANZE</h3>
+                        <p class="text-cyanAccent text-xs font-bold font-mono mt-1 uppercase tracking-wider">
+                            Ingénieur en Génie-Informatique
+                        </p>
+                        <p class="text-slate-400 text-xs mt-2">
+                            CEO & Fondateur de RIT-SOLUTION
+                        </p>
+
+                        <div class="flex justify-center gap-3 mt-5">
+                            <a href="#" onclick="openWhatsapp('Bonjour Ir. Moïse AGANZE, je souhaite échanger sur un projet.')" class="w-10 h-10 rounded-full bg-slate-900 hover:bg-emerald-600 flex items-center justify-center text-slate-300 hover:text-white transition-colors border border-slate-800" title="Contacter sur WhatsApp">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                            </a>
+                            <a href="mailto:redeemitsolution@gmail.com?subject=Contact%20CEO%20RIT-SOLUTION" class="w-10 h-10 rounded-full bg-slate-900 hover:bg-brand-600 flex items-center justify-center text-slate-300 hover:text-white transition-colors border border-slate-800" title="Envoyer un Mail direct">
+                                <i class="fa-solid fa-envelope text-lg"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- CEO Vision Content -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brand-950 border border-brand-500/30 text-xs font-mono text-brand-300">
+                            <i class="fa-solid fa-quote-left text-cyanAccent"></i> Le mot de la Direction Générale
+                        </div>
+
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-snug">
+                            "Ouvrir les portes de la transformation digitale avec rigueur et ingénierie."
+                        </h2>
+
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light">
+                            Chez <strong class="text-white">RIT-SOLUTION (Redeem IT Solutions)</strong>, nous considérons l'informatique comme le levier fondamental de modernité, de productivité et de sécurité pour chaque entreprise.
+                        </p>
+
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light">
+                            Que ce soit pour bâtir une application sur-mesure, interconnecter vos sites réseaux, déployer la vidéosurveillance intelligente ou former la prochaine génération d'experts IT, nous garantissons un accompagnement technique de haut niveau.
+                        </p>
+
+                        <div class="pt-4 grid grid-cols-2 gap-4 border-t border-slate-800">
+                            <div>
+                                <h5 class="text-white font-bold text-sm">Vision</h5>
+                                <p class="text-slate-400 text-xs mt-1">L'excellence technique et l'innovation constante au service de nos clients.</p>
+                            </div>
+                            <div>
+                                <h5 class="text-white font-bold text-sm">Engagement</h5>
+                                <p class="text-slate-400 text-xs mt-1">Proximité, fiabilité des systèmes et accompagnement personnalisé.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 relative bg-slate-950 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-emeraldAccent font-mono text-xs tracking-widest uppercase font-bold px-3 py-1.5 rounded-full bg-emerald-950/60 border border-emerald-500/30">
+                    Contact & Prise de Rendez-vous
+                </span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight">
+                    Lancez Votre <span class="gradient-text">Projet Dès Aujourd'hui</span>
+                </h2>
+                <p class="text-slate-400 text-base">
+                    Une question, une demande de devis ou un projet de formation ? Nos ingénieurs vous répondent dans les plus brefs délais.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-12">
+                
+                <!-- Contact Details -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="glass-card rounded-2xl p-6 space-y-6">
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-brand-600/20 text-cyanAccent flex items-center justify-center shrink-0 text-xl border border-brand-500/30">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-base">RIT-SOLUTION / Redeem IT Solutions</h4>
+                                <p class="text-slate-400 text-xs mt-1">Services Informatiques, Génie-Informatique & Digitalisation</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-600/20 text-emeraldAccent flex items-center justify-center shrink-0 text-xl border border-emerald-500/30">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-base">Téléphone & WhatsApp</h4>
+                                <p class="text-slate-300 text-sm font-mono mt-1">Ligne Directe / WhatsApp Officiel</p>
+                                <p class="text-slate-400 text-xs">Assistance Technique Lundi - Samedi (8h - 18h)</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-violet-600/20 text-violetAccent flex items-center justify-center shrink-0 text-xl border border-violet-500/30">
+                                <i class="fa-solid fa-envelope-open-text"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-base">Email Officiel</h4>
+                                <a href="mailto:redeemitsolution@gmail.com" class="text-cyanAccent hover:underline text-sm font-mono mt-1 block">redeemitsolution@gmail.com</a>
+                                <p class="text-slate-400 text-xs">Traitement garanti des demandes sous 24h</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Direct WhatsApp Banner -->
+                    <div class="p-6 rounded-2xl bg-gradient-to-r from-emerald-900/60 to-teal-900/40 border border-emerald-500/30 text-center space-y-3">
+                        <i class="fa-brands fa-whatsapp text-4xl text-emeraldAccent"></i>
+                        <h4 class="text-white font-bold text-lg">Échanger Directement sur WhatsApp</h4>
+                        <p class="text-xs text-slate-300">Entrez directement en relation avec l'équipe technique de RIT-SOLUTION.</p>
+                        <button onclick="openWhatsapp('Bonjour RIT-SOLUTION, je souhaite un devis ou une assistance.')" class="inline-block px-6 py-2.5 bg-emeraldAccent hover:bg-emerald-400 text-slate-950 font-extrabold text-xs rounded-xl transition-colors shadow-lg">
+                            Ouvrir le Chat WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="lg:col-span-7">
+                    <form onsubmit="handleContactSubmit(event)" class="glass-panel rounded-3xl p-8 space-y-6 border border-slate-800">
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 uppercase mb-2">Nom Complet</label>
+                                <input type="text" id="contact-name" required placeholder="ex: Jean Dupont" class="w-full bg-slate-950 text-white border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-cyanAccent">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 uppercase mb-2">Adresse Email</label>
+                                <input type="email" id="contact-email" required placeholder="ex: contact@entreprise.com" class="w-full bg-slate-950 text-white border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-cyanAccent">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 uppercase mb-2">Téléphone / WhatsApp</label>
+                                <input type="tel" id="contact-phone" placeholder="+243 ..." class="w-full bg-slate-950 text-white border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-cyanAccent">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 uppercase mb-2">Service Concerné</label>
+                                <select id="contact-service" class="w-full bg-slate-950 text-slate-300 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-cyanAccent">
+                                    <option>Applications Web, Android & iOS</option>
+                                    <option>Systèmes Informatiques, Réseaux & IoT</option>
+                                    <option>Wi-Fi Publics & Vidéosurveillance IP</option>
+                                    <option>Formation IT (RIT Academy)</option>
+                                    <option>Accompagnement & Projets Numériques</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 uppercase mb-2">Message & Description du Besoin</label>
+                            <textarea id="contact-message" rows="4" required placeholder="Décrivez votre projet ou vos questions..." class="w-full bg-slate-950 text-white border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-cyanAccent"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 bg-gradient-to-r from-brand-600 via-brand-500 to-cyanAccent text-slate-950 font-extrabold rounded-xl text-sm transition-all shadow-xl shadow-brand-600/30 hover:scale-[1.01]">
+                            <i class="fa-solid fa-paper-plane mr-2"></i> Envoyer Mon Message par Email
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 border-t border-slate-900 pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-10 pb-12 border-b border-slate-900">
+                
+                <div class="space-y-4 md:col-span-1">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center p-1.5 text-white shadow-lg">
+                            <svg viewBox="0 0 200 200" class="w-full h-full fill-current">
+                                <rect x="30" y="32" width="140" height="92" rx="14" fill="none" stroke="currentColor" stroke-width="11"/>
+                                <path d="M10 142 H190 L170 158 H30 Z" fill="currentColor"/>
+                                <text x="54" y="102" font-family="Arial" font-weight="900" font-size="56" fill="currentColor">R</text>
+                                <path d="M80 50 H120 V115 H100 V68 H80 Z" fill="currentColor"/>
+                                <text x="120" y="102" font-family="Arial" font-weight="900" font-size="56" fill="currentColor">S</text>
+                            </svg>
+                        </div>
+                        <span class="font-extrabold text-lg text-white">RIT-SOLUTION</span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed font-light">
+                        Redeem IT Solutions • Door to Digital World. Expertise en ingénierie logicielle, réseaux d'entreprises, IoT & formation IT.
+                    </p>
+                </div>
+
+                <div>
+                    <h5 class="text-white font-bold text-sm mb-4">Nos Domaines d'Action</h5>
+                    <ul class="space-y-2 text-xs text-slate-400">
+                        <li><a href="#services" class="hover:text-cyanAccent">Applications Web, Android & iOS</a></li>
+                        <li><a href="#services" class="hover:text-cyanAccent">Infrastructures Réseaux & IoT</a></li>
+                        <li><a href="#services" class="hover:text-cyanAccent">Wi-Fi Publics & Portails Captifs</a></li>
+                        <li><a href="#services" class="hover:text-cyanAccent">Vidéosurveillance Caméras IP</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="text-white font-bold text-sm mb-4">Académie & Projets</h5>
+                    <ul class="space-y-2 text-xs text-slate-400">
+                        <li><a href="#academy" class="hover:text-cyanAccent">Formations IT Pratiques</a></li>
+                        <li><a href="#estimator" class="hover:text-cyanAccent">Simulateur de Devis Express</a></li>
+                        <li><a href="#ceo" class="hover:text-cyanAccent">Direction & Leadership</a></li>
+                        <li><a href="#contact" class="hover:text-cyanAccent">Accompagnement Projets</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="text-white font-bold text-sm mb-4">Direction Générale</h5>
+                    <p class="text-xs text-slate-300 font-semibold">Ir. Moïse AGANZE</p>
+                    <p class="text-[11px] text-slate-400">Ingénieur en Génie-Informatique</p>
+                    <p class="text-[11px] text-brand-400 mt-2 font-mono">CEO & Lead Architect</p>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>&copy; <span id="current-year"></span> RIT-SOLUTION (Redeem IT Solutions). Tous droits réservés.</p>
+                <div class="flex items-center gap-6">
+                    <a href="#hero" class="hover:text-slate-300">Accueil</a>
+                    <a href="#services" class="hover:text-slate-300">Services</a>
+                    <a href="#contact" class="hover:text-slate-300">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="universal-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md">
+        <div class="glass-panel rounded-3xl max-w-lg w-full p-6 border border-slate-700 space-y-4 relative">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white p-2">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <button onclick="openWhatsapp('Bonjour RIT-SOLUTION, je viens de consulter votre site web et souhaite un contact direct.')" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emeraldAccent hover:bg-emerald-400 text-slate-950 flex items-center justify-center text-3xl shadow-2xl hover:scale-110 transition-transform" title="Discuter sur WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </button>
+
+    <script>
+        // Configuration Globale RIT-SOLUTION
+        // Remplacez les '000000000' par le numéro exact (format international sans le +)
+        const RIT_CONFIG = {
+            whatsappNumber: "243970000000", // Exemple DRC +243 (Entrez votre numéro complet ici)
+            officialEmail: "redeemitsolution@gmail.com"
+        };
+
+        function openWhatsapp(customText) {
+            let number = RIT_CONFIG.whatsappNumber;
+            // Si le numéro par défaut n'est pas rempli, on demande au besoin ou on ouvre avec le texte prérempli
+            let url = `https://wa.me/${number}?text=${encodeURIComponent(customText)}`;
+            window.open(url, '_blank');
+        }
+
+        // Set Year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Nav Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            menuIcon.className = mobileMenu.classList.contains('hidden') ? 'fa-solid fa-bars text-2xl' : 'fa-solid fa-xmark text-2xl';
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = 'fa-solid fa-bars text-2xl';
+            });
+        });
+
+        // Background Cyber Node Network Canvas
+        const canvas = document.getElementById('tech-canvas');
+        const ctx = canvas.getContext('2d');
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        const particles = [];
+        const count = Math.min(Math.floor(window.innerWidth / 20), 60);
+
+        for(let i=0; i<count; i++) {
+            particles.push({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                vx: (Math.random() - 0.5) * 0.7,
+                vy: (Math.random() - 0.5) * 0.7,
+                radius: Math.random() * 2 + 1
+            });
+        }
+
+        function animateCanvas() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for(let i=0; i<particles.length; i++) {
+                let p = particles[i];
+                p.x += p.vx;
+                p.y += p.vy;
+
+                if(p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                if(p.y < 0 || p.y > canvas.height) p.vy *= -1;
+
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = '#00f2fe';
+                ctx.fill();
+
+                for(let j=i+1; j<particles.length; j++) {
+                    let p2 = particles[j];
+                    let dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+                    if(dist < 120) {
+                        ctx.beginPath();
+                        ctx.moveTo(p.x, p.y);
+                        ctx.lineTo(p2.x, p2.y);
+                        ctx.strokeStyle = `rgba(0, 130, 234, ${1 - dist/120})`;
+                        ctx.lineWidth = 0.6;
+                        ctx.stroke();
+                    }
+                }
+            }
+            requestAnimationFrame(animateCanvas);
+        }
+        animateCanvas();
+
+        // Simulator Tab Switcher
+        function switchSim(type) {
+            document.querySelectorAll('.sim-tab').forEach(b => {
+                b.className = 'sim-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-950 text-slate-400 hover:text-white flex items-center gap-2 transition-all border border-slate-800';
+            });
+            document.querySelectorAll('.sim-content').forEach(c => c.classList.add('hidden'));
+
+            document.getElementById('sim-btn-' + type).className = 'sim-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-600 text-white flex items-center gap-2 transition-all';
+            document.getElementById('sim-screen-' + type).classList.remove('hidden');
+        }
+
+        function triggerIotUpdate() {
+            const temp = (20 + Math.random() * 8).toFixed(1);
+            const hum = Math.floor(45 + Math.random() * 20);
+            document.getElementById('sim-temp').textContent = temp + '°C';
+            document.getElementById('sim-hum').textContent = hum + '%';
+        }
+
+        function simConnectWifi() {
+            const msg = document.getElementById('wifi-status-msg');
+            msg.textContent = " Authentification réussie. Redirection vers le portail...";
+            msg.className = "text-xs font-mono text-emeraldAccent mt-2";
+        }
+
+        // Estimator Calculation Logic
+        function calculateEstimate() {
+            const app = parseInt(document.getElementById('opt-app').value) || 0;
+            const net = parseInt(document.getElementById('opt-network').value) || 0;
+            const cctv = parseInt(document.getElementById('opt-cctv').value) || 0;
+            const train = parseInt(document.getElementById('opt-training').value) || 0;
+
+            const total = app + net + cctv + train;
+            document.getElementById('estimated-price').textContent = '$' + total + ' USD';
+        }
+
+        // Service Details Modal Data
+        const serviceModalData = {
+            dev: {
+                title: "Conception Web, Android & iOS",
+                icon: "fa-mobile-screen-button text-cyanAccent",
+                desc: "RIT-SOLUTION développe des applications web et mobiles haute performance (Android, iOS, PWA) adaptées aux besoins spécifiques de votre entreprise. Nous gérons le design UI/UX, le développement backend, la sécurité des données et le déploiement sur les stores."
+            },
+            iot: {
+                title: "Systèmes Informatiques, Réseaux & IoT",
+                icon: "fa-network-wired text-emeraldAccent",
+                desc: "Implémentation d'infrastructures réseaux d'entreprise sécurisées (LAN/WAN), câblage informatique, baies de brassage, routage avancé et intégration de systèmes d'automatisation IoT avec capteurs intelligents."
+            },
+            cctv: {
+                title: "Wi-Fi Publics & Vidéosurveillance IP",
+                icon: "fa-shield-halved text-violetAccent",
+                desc: "Installation de zones Wi-Fi à haut débit avec portails captifs d'accès et monétisation. Pose de caméras IP HD avec enregistrement vidéo en continu et surveillance en temps réel depuis votre smartphone."
+            },
+            consulting: {
+                title: "Mise en Place de Projets & Accompagnement",
+                icon: "fa-diagram-project text-pink-400",
+                desc: "Nous accompagnons vos projets digitaux de l'idée jusqu'à la livraison finale : rédaction du cahier des charges, audit technique, conduite du changement et suivi de projet Agile."
+            },
+            maintenance: {
+                title: "Infogérance & Maintenance Informatique",
+                icon: "fa-gears text-cyanAccent",
+                desc: "Contrats de maintenance préventive et curative, dépannage informatique sur site et à distance, sauvegarde automatique Cloud et sécurisation de vos équipements."
+            }
+        };
+
+        function openServiceModal(key) {
+            const data = serviceModalData[key];
+            if(!data) return;
+
+            const content = `
+                <div class="text-center space-y-4">
+                    <div class="w-16 h-16 rounded-2xl bg-slate-900 border border-slate-700 flex items-center justify-center mx-auto text-3xl">
+                        <i class="fa-solid ${data.icon}"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">${data.title}</h3>
+                    <p class="text-slate-300 text-xs sm:text-sm leading-relaxed text-left font-light">${data.desc}</p>
+                    <div class="pt-4 flex gap-3">
+                        <button onclick="openWhatsapp('Bonjour RIT-SOLUTION, je souhaite en savoir plus sur : ${data.title}')" class="w-full py-3 bg-emeraldAccent hover:bg-emerald-400 text-slate-950 font-extrabold rounded-xl text-xs transition-colors flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> Demander une Offre sur WhatsApp
+                        </button>
+                    </div>
+                </div>
+            `;
+            document.getElementById('modal-content').innerHTML = content;
+            document.getElementById('universal-modal').classList.remove('hidden');
+        }
+
+        function registerCourse(courseName) {
+            const content = `
+                <div class="text-center space-y-4">
+                    <div class="w-16 h-16 rounded-2xl bg-amber-500/20 text-amber-400 border border-amber-500/30 flex items-center justify-center mx-auto text-3xl">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">Pré-Inscription RIT Academy</h3>
+                    <p class="text-slate-300 text-xs">Module sélectionné : <strong class="text-amber-400">${courseName}</strong>.</p>
+                    
+                    <form onsubmit="handleRegistrationSubmit(event, '${courseName}')" class="space-y-3 text-left">
+                        <input type="text" id="reg-name" required placeholder="Votre Nom complet" class="w-full bg-slate-950 text-white border border-slate-800 rounded-xl px-4 py-2.5 text-xs focus:outline-none focus:border-amber-400">
+                        <input type="tel" id="reg-phone" required placeholder="Téléphone / WhatsApp" class="w-full bg-slate-950 text-white border border-slate-800 rounded-xl px-4 py-2.5 text-xs focus:outline-none focus:border-amber-400">
+                        <button type="submit" class="w-full py-3 bg-amber-500 text-slate-950 font-extrabold rounded-xl text-xs hover:bg-amber-400 transition-colors">
+                            Valider l'inscription sur WhatsApp
+                        </button>
+                    </form>
+                </div>
+            `;
+            document.getElementById('modal-content').innerHTML = content;
+            document.getElementById('universal-modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('universal-modal').classList.add('hidden');
+        }
+
+        function handleQuoteSubmit(e) {
+            e.preventDefault();
+            const total = document.getElementById('estimated-price').textContent;
+            const message = `Bonjour RIT-SOLUTION, j'ai configuré un projet sur votre site avec une estimation indicative de ${total}. Je souhaite échanger avec l'Ingénieur Moïse AGANZE pour établir un devis formel.`;
+            openWhatsapp(message);
+        }
+
+        function handleRegistrationSubmit(e, course) {
+            e.preventDefault();
+            const name = document.getElementById('reg-name').value;
+            const phone = document.getElementById('reg-phone').value;
+            const message = `Bonjour RIT-SOLUTION, je m'appelle ${name} (${phone}) et je souhaite m'inscrire à la formation : ${course}. Merci de m'envoyer le programme détaillé et la procédure d'admission.`;
+            openWhatsapp(message);
+            closeModal();
+        }
+
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('contact-name').value;
+            const email = document.getElementById('contact-email').value;
+            const phone = document.getElementById('contact-phone').value;
+            const service = document.getElementById('contact-service').value;
+            const msg = document.getElementById('contact-message').value;
+
+            const subject = encodeURIComponent(`Nouveau Message de ${name} - Service: ${service}`);
+            const body = encodeURIComponent(`Nom: ${name}\nEmail: ${email}\nTéléphone/WhatsApp: ${phone}\nService concerné: ${service}\n\nMessage:\n${msg}`);
+
+            // Ouverture du client mail par défaut configuré vers redeemitsolution@gmail.com
+            window.location.href = `mailto:${RIT_CONFIG.officialEmail}?subject=${subject}&body=${body}`;
+
+            const content = `
+                <div class="text-center space-y-4 py-4">
+                    <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emeraldAccent flex items-center justify-center mx-auto text-3xl border border-emerald-500/40">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white">Redirection Email en Cours</h3>
+                    <p class="text-slate-300 text-xs leading-relaxed">Votre application de messagerie a été sollicitée pour transmettre votre message directement à <strong class="text-cyanAccent">${RIT_CONFIG.officialEmail}</strong>.</p>
+                    <p class="text-xs text-slate-400">Vous pouvez également nous écrire directement sur WhatsApp.</p>
+                    <div class="flex gap-3 justify-center pt-2">
+                        <button onclick="openWhatsapp('Bonjour, je vous ai envoyé un message par mail concernant ${service}')" class="px-5 py-2.5 bg-emeraldAccent text-slate-950 font-bold rounded-xl text-xs">
+                            <i class="fa-brands fa-whatsapp mr-1"></i> Notifier sur WhatsApp
+                        </button>
+                        <button onclick="closeModal()" class="px-5 py-2.5 bg-slate-800 text-white font-bold rounded-xl text-xs">
+                            Fermer
+                        </button>
+                    </div>
+                </div>
+            `;
+            document.getElementById('modal-content').innerHTML = content;
+            document.getElementById('universal-modal').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
